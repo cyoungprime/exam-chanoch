@@ -1,0 +1,5 @@
+Q1. pwd מציג את הנתיב אל התקיה בה אתה נמצא כרגע. cd - מעלה תקיה אחת למעלה
+
+Q2. mkdir logs && cd logs/ && touch app.log
+
+Q3. ls /etc/ > txt.list_etc
